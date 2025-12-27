@@ -3,6 +3,7 @@ import Current from "./components/Current/Current"
 import Navbar from "./components/Navbar/Navbar"
 import { useWeather } from "./store/useWeather"
 import Daily from "./components/Daily/Daily"
+import Loader from "./loader/loader"
 
 function App() {
 
@@ -22,8 +23,7 @@ function App() {
       <Current/>
       <Daily/>
     </div>
-     : 
-      <h2>Загрузка...</h2>
+     : <Loader/>
     }
     </div>
     </>
